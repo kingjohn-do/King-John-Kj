@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>King John — Rajanya Roti John</title>
+<meta name="description" content="King John — Roti John & Roti Baghdad. Pesan langsung via WhatsApp, gratis ongkir area tertentu, halal.">
+<meta name="theme-color" content="#F5B301">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-top">
+      <img class="logo" id="brandLogo" src="assets/logo.svg" alt="Logo King John">
+      <div class="brand-text">
+        <h1 id="brandName">King John</h1>
+        <p id="brandTagline">Rajanya Roti John</p>
+      </div>
+      <span class="status-pill" id="statusPill">● Buka</span>
+    </div>
+    <div class="header-links" id="socialLinks"></div>
+  </header>
+
+  <!-- ===== PROMO CAROUSEL ===== -->
+  <section class="section promo-section">
+    <div class="promo-track" id="promoTrack"></div>
+  </section>
+
+  <!-- ===== INFO STRIP (ongkir + alamat singkat) ===== -->
+  <section class="info-strip">
+    <div class="info-card">
+      <span class="info-icon">🛵</span>
+      <p id="deliveryText"></p>
+    </div>
+    <button class="info-card info-card--btn" id="mapsQuickBtn">
+      <span class="info-icon">📍</span>
+      <p id="outletShort"></p>
+    </button>
+  </section>
+
+  <!-- ===== CATEGORY TABS ===== -->
+  <nav class="tabs" id="tabs"></nav>
+
+  <!-- ===== MENU GRID ===== -->
+  <section class="section">
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <!-- ===== PEMBAYARAN ===== -->
+  <section class="section block">
+    <h2 class="block-title">Pembayaran</h2>
+    <div class="payment-box">
+      <ul class="payment-methods" id="paymentMethods"></ul>
+      <img id="qrisImg" class="qris-img" src="assets/qris.svg" alt="QRIS King John">
+    </div>
+  </section>
+
+  <!-- ===== ALAMAT / MAPS ===== -->
+  <section class="section block">
+    <h2 class="block-title">Alamat Outlet</h2>
+    <p class="outlet-address" id="outletAddress"></p>
+    <div class="map-wrap">
+      <iframe id="mapEmbed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <a class="btn btn-outline" id="mapsOpenBtn" target="_blank" rel="noopener">Buka di Google Maps</a>
+  </section>
+
+  <!-- ===== HALAL ===== -->
+  <section class="section halal-block" id="halalBlock">
+    <img id="halalLogo" src="assets/halal.svg" alt="Logo Halal">
+    <div>
+      <p class="halal-title">Bersertifikat Halal</p>
+      <p class="halal-number" id="halalNumber"></p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p id="footerBrand"></p>
+    <p class="footer-phone" id="footerPhone"></p>
+    <p class="footer-credit">Website ini dibuat dengan ❤️ untuk berkembang bersama customer.</p>
+  </footer>
+
+  <div style="height:90px"></div>
+</div>
+
+<!-- ===== FLOATING CART BUTTON ===== -->
+<button class="fab-cart" id="fabCart">
+  🛒 <span id="cartCount">0</span>
+  <span class="fab-total" id="cartTotalMini">Rp0</span>
+</button>
+
+<!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+<a class="fab-wa" id="fabWa" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26"><path fill="#fff" d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.6.7 5 1.9 7.1L3 29l6.4-2.1c2 .9 4.2 1.4 6.6 1.4 7 0 12.7-5.7 12.7-12.6C28.7 8.7 23 3 16 3zm0 23.1c-2.1 0-4.1-.5-5.9-1.6l-.4-.2-3.8 1.2 1.3-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.7C5.2 9.9 10 5.2 16 5.2s10.8 4.7 10.8 10.5S22 26.1 16 26.1zm5.9-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.9-1.7-2.2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.8-1-2.4-.3-.6-.5-.6-.7-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.3 2.4 3.7 5.8 5.1.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<!-- ===== MENU DETAIL MODAL ===== -->
+<div class="modal-overlay" id="menuModalOverlay">
+  <div class="modal" id="menuModal"></div>
+</div>
+
+<!-- ===== CART DRAWER ===== -->
+<div class="drawer-overlay" id="cartOverlay">
+  <div class="drawer" id="cartDrawer">
+    <div class="drawer-handle"></div>
+    <h2 class="drawer-title">Keranjang Pesanan</h2>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="voucher-row">
+      <input type="text" id="voucherInput" placeholder="Masukkan kode voucher">
+      <button id="applyVoucherBtn" class="btn btn-dark-sm">Pakai</button>
+    </div>
+    <p class="voucher-msg" id="voucherMsg"></p>
+    <div class="cart-summary">
+      <div class="cart-row"><span>Subtotal</span><span id="cartSubtotal">Rp0</span></div>
+      <div class="cart-row" id="discountRow" style="display:none"><span>Diskon</span><span id="cartDiscount">-Rp0</span></div>
+      <div class="cart-row cart-row--total"><span>Total</span><span id="cartTotal">Rp0</span></div>
+    </div>
+    <form class="checkout-form" id="checkoutForm">
+      <input required type="text" id="custName" placeholder="Nama Penerima">
+      <input required type="tel" id="custPhone" placeholder="No. HP Kamu (untuk konfirmasi)">
+      <textarea id="custAddress" placeholder="Alamat pengantaran (isi jika mau delivery, kosongkan jika ambil di outlet)"></textarea>
+      <div class="order-type">
+        <label><input type="radio" name="orderType" value="Delivery" checked> Delivery</label>
+        <label><input type="radio" name="orderType" value="Ambil Sendiri"> Ambil di Outlet</label>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Checkout via WhatsApp</button>
+    </form>
+    <button class="btn btn-text" id="closeCartBtn">Tutup</button>
+  </div>
+</div>
+
+<!-- ===== INVOICE MODAL ===== -->
+<div class="modal-overlay" id="invoiceOverlay">
+  <div class="modal invoice-modal" id="invoiceModal"></div>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
