@@ -49,7 +49,7 @@ const KING_JOHN_CONFIG = {
   // 5) LOGO HALAL
   halal: {
     show: true,
-    number: "ID00110000XXXXXXX2026",   // ganti dengan nomor sertifikat halal asli kamu
+    number: "ID32110067560380526",   // ganti dengan nomor sertifikat halal asli kamu
     logo: "assets/halal.svg"           // ganti dengan file resmi logo Halal Indonesia (BPJPH) milikmu
   },
 
@@ -71,7 +71,7 @@ const KING_JOHN_CONFIG = {
     {
       title: "Beli 2 Gratis 1 Add On",
       image: "assets/promo2.svg",
-      description: "Beli 2 Roti John ukuran Large, gratis 1 add on pilihan.",
+      description: "Beli 2 Roti John ukuran XtraLarge, gratis 1 add on pilihan.",
       voucherCode: "GRATIS1ADDON",
       discountPercent: 0
     }
@@ -123,9 +123,9 @@ const KING_JOHN_CONFIG = {
     {
       id: "rj-original",
       category: "Roti John",
-      name: "Roti John Original",
+      name: "Lite John",
       photo: "assets/roti-john.svg",
-      basePrice: 20000,
+      basePrice: 22000,
       description: "Roti John klasik isi telur, potongan sayur kolbis & selada, daging ayam cincang, saus khas King John, mayonais, dan saus sambal.",
     },
     {
