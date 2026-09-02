@@ -26,16 +26,16 @@ const KING_JOHN_CONFIG = {
 
   // 2) KONTAK & CHECKOUT WHATSAPP
   contact: {
-    whatsappNumber: "6281234567890",      // format 62xxxxxxxxxx (tanpa + / spasi / 0 di depan)
+    whatsappNumber: "6285157188619",      // format 62xxxxxxxxxx (tanpa + / spasi / 0 di depan)
     displayPhone: "0812-3456-7890",
-    openHour: "10:00",
+    openHour: "16.00",
     closeHour: "22:00"
   },
 
   // 3) ALAMAT OUTLET (terhubung Google Maps)
   outlet: {
     name: "King John - Roti John & Roti Baghdad",
-    address: "Jl. Contoh Raya No. 88, Cikarang, Jawa Barat",
+    address: "Jl. Antara Raya, RT.012/RW.010, Harapan Jaya, Kecamatan Medan Satria, Kota Bks, Jawa Barat 17124",
     mapsShareUrl: "https://maps.app.goo.gl/xxxxxxxx",  // link "Bagikan" dari Google Maps outlet kamu
     mapsEmbedUrl: "https://www.google.com/maps?q=-6.2607,107.1420&output=embed" // ganti koordinat outlet kamu
   },
